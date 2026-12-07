@@ -26,7 +26,7 @@ Requires Windows 11 (build 22000 or later).
   ISNA, MWL, Egypt and 18 more; automatic method by country
 - Reminders 10, 5 and 0 minutes before each prayer, with a Silence button, or each prayer's own, and a reminder before
   sunrise; iqama times for your mosque, set by hand or taken from the timetable your mosque publishes (a CSV, JSON or
-  iCalendar link, or islamic.app)
+  iCalendar link, or islamic.app), and its adhan times too if you like
 - The adhan at prayer time, on or off and with its own sound for each prayer, with fade-in, trimming, your own recordings
   and an online library of 169 adhans; the Fajr adhan at Fajr, some minutes later or at your mosque's time
 - A Quran player: 242 reciters, streaming or downloaded for offline listening; it pauses for the adhan
@@ -47,7 +47,8 @@ Requires Windows 11 (build 22000 or later).
 - Prayer times as calendar events (.ics) for Outlook or Google Calendar
 - Stays quiet during calls, while the camera is on, in Do not disturb and in full-screen presentations
 - A green glow around the screen edges a few minutes before each prayer
-- An optional floating countdown, since the taskbar can't show text
+- An optional countdown on screen, since the taskbar can't show text: the island at the top, which opens on hover
+  into today's times, the Quran player and a button to skip the next adhan, or a floating pill
 - Desktop widgets (prayer times and Ramadan), and Widgets-board widgets in the Store version
 - English, Turkish, Arabic, Urdu, Indonesian, Malay, French, Russian, German, Bengali, Persian and Spanish, right to left in Arabic, Urdu and Persian
 
