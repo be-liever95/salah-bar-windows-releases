@@ -30,8 +30,9 @@ Requires Windows 11 (build 22000 or later).
 - The adhan at prayer time, on or off and with its own sound for each prayer, with fade-in, trimming, your own recordings
   and an online library of 169 adhans; the Fajr adhan at Fajr, some minutes later or at your mosque's time
 - A Quran player: 242 reciters, streaming or downloaded for offline listening; it pauses for the adhan
-- The Mushaf, following the recitation, with translations and tafsir; search the Quran in Arabic, in a translation
-  or by surah name, and keep bookmarks with notes
+- The Mushaf, following the recitation, with translations and tafsir beside the page; printed pages
+  with the juz, hizb and surah in the frame; Go to any surah, juz, hizb, page or ayah, and several reading places kept
+  the same on your devices; search the Quran in Arabic, in a translation or by surah name, and keep bookmarks with notes
 - Hifz mode: repeat a range of ayahs to memorise them
 - A prayer log with streaks and qada counts, Sunnah prayers too, jama'ah and the masjid if you like, a qada planner and a
   weekly look back
@@ -44,6 +45,8 @@ Requires Windows 11 (build 22000 or later).
 - The 99 Names of Allah with their meanings, where they are in the Quran and a recording of each
 - A zakat calculator and a printable monthly timetable
 - One sync file in the cloud drive you choose, shared with Salah Bar on Android; export and restore all your data
+- The adhan on Google Nest, Chromecast and Sonos speakers on your network, and on Amazon Echo through the Salah Bar
+  skill, with the Friday khutbah
 - Prayer times as calendar events (.ics) for Outlook or Google Calendar
 - Stays quiet during calls, while the camera is on, in Do not disturb and in full-screen presentations
 - A green glow around the screen edges a few minutes before each prayer

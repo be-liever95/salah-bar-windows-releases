@@ -1,6 +1,6 @@
 # Privacy
 
-*Last updated: 15 November 2026*
+*Last updated: 25 November 2026*
 
 Salah Bar for Windows doesn't collect, store or send any personal data to its developer. It has
 no accounts, ads, tracking or analytics. Your settings, location and prayer log stay on your PC,
@@ -20,7 +20,8 @@ about 10 km, goes to Open-Meteo (see below).
 - **Sync (only if you turn it on).** In Settings → Sync you choose a file in a cloud drive you
   already use (OneDrive, Google Drive, Dropbox or any folder your PC syncs). Salah Bar then writes
   your settings, prayer log, Ramadan log, Khatma progress, Quran places and bookmarks, daily wird,
-  tasbih, zakat sheet and the adhkar and Al-Kahf you've done to that file, with this
+  tasbih, zakat sheet, the adhkar and Al-Kahf you've done and, if you use For sisters, the excused
+  days to that file, with this
   PC's name (as Windows shows in Settings → System → About) so your other devices can show where
   the data came from, and reads what your other devices wrote there. The file goes only where you
   put it: Salah Bar has no server and sends it nowhere else, and the developer never sees it. Your
@@ -35,13 +36,21 @@ about 10 km, goes to Open-Meteo (see below).
   token is kept on your PC in `%LOCALAPPDATA%\SalahBar`, protected with Windows' data protection for
   your user account, with your account's email address to show it. Google's privacy policy applies
   to your Google account and Drive. *Sign Out* takes this PC's data out of the file and stops syncing
-  here; *Remove my data from Drive* deletes the file from your Drive (every device's data in it) and
-  takes Salah Bar's access away. You can also remove Salah Bar's access at any time from your Google
+  here; *Remove my data from Drive* deletes Salah Bar's files from your Drive (the sync file, with
+  every device's data in it, and any books your Mac, iPhone or Android device keeps there with *Keep
+  My Imports in Google Drive*) and takes Salah Bar's access away. The Windows app doesn't upload or
+  read those books yet. You can also remove Salah Bar's access at any time from your Google
   Account (Security → Third-party apps), and Drive → Settings → Manage apps lets you delete its
   hidden data. Salah Bar's use of information received from Google APIs adheres to the
   [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
-  including the Limited Use requirements: it only reads and writes its own sync file in your Drive,
+  including the Limited Use requirements: it only reads and writes its own files in your Drive,
   to sync your devices, and never uses it for anything else or passes it to anyone.
+- **Speakers (off until you turn it on).** *Settings → Notifications → Speakers* finds the Google
+  Cast and Sonos speakers on your home network (with Windows' own network discovery) and plays the
+  adhan on them. For each adhan the PC offers that one audio file on your network at an address
+  with a random part, and the speaker fetches it from the PC; the speaker gets nothing else but the
+  prayer's name as the title. Nothing goes over the internet or to the developer. Which speakers
+  you chose, and when each last played, stay on that PC.
 - **Widgets.** The widgets on the Windows Widgets board and the desktop show prayer times,
   the Qibla and the Ramadan countdown. They are drawn from your PC's data by Windows' widget
   host; nothing is sent to the internet for them.
